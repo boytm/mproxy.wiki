@@ -22,7 +22,7 @@ kcptun.exe -l 0.0.0.0:8081 -r your_server:50010 --key my_password --crypt aes --
 ### 浏览器使用方法
 设置对所有协议使用相同 HTTP 代理: http://127.0.0.1:8081 即可
 
-### 的使用方法
+### 命令行工具的使用方法
 Linux 上使用 git 或者 curl 类工具，一般设置下面环境变量即可
 ```bash
 export HTTP_PROXY=http://127.0.0.1:8081                 
