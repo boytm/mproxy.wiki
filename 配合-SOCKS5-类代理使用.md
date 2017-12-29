@@ -1,3 +1,5 @@
+mproxy 运行在本地，工作在 SOCKS5 转 HTTP 代理模式，将 SOCKS5 转 HTTP，这样就客户端以 HTTP 代理方式直接访问 mproxy 的本地端口即可。
+
 # 1. 这里以 shadowsocks-libev 为例
 
 ## 1.1. 远端服务器：
