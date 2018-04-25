@@ -6,7 +6,7 @@
 ss-server -s 0.0.0.0 -p 50000 -k my_password -m aes-256-cfb -a nobody -u
 ```
 备注：
-* mproxy 只支持 stream cipher， 不支持 shadowsocks-libev 提出的 AEAD cipher；
+* mproxy 支持 stream cipher （libsodium 的 salsa20、chacha20、xchacha20、chacha20-ietf 不支持）、 AEAD cipher （libsodium 的 chacha20-poly1305、xchacha20-ietf-poly1305）；
 * mproxy 不支持 shadowsocks-libev 提出的 OTA (one time auth 一次性验证)，这个当前也已经被 shadowsocks-libev 给 deprecated 了。
 
 ## 1.2. 本地：
