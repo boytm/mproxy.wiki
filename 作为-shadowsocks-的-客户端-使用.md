@@ -13,6 +13,7 @@ type | name | shadowsocks(python版) | mproxy(openssl 1.1 版） | mproxy(mbedtl
  -|-|-----------------------|-------------------------|-----------------
 stream | salsa20 | * |  | 
 stream | chacha20 | * |  | 
+stream | chacha20-ietf | * |  | *
 stream | xchacha20 | * |  | 
 stream | aes-{128\|192\|256}-ofb | * | * | *
 stream | aes-{128\|192\|256}-ctr | * | * | *
@@ -27,10 +28,10 @@ stream | rc4 | * | * | *
 stream | rc4-md5 | * | * | *
 stream | table | * | * | *
 AEAD | chacha20-poly1305 | * |  | 
-AEAD | chacha20-ietf-poly1305 | * | * | 
+AEAD | chacha20-ietf-poly1305 | * | * | * 
 AEAD | xchacha20-ietf-poly1305 | * |  | 
-AEAD | aes-{128\|192\|256}-gcm | * | * | 
-AEAD | aes-{128\|192\|256}-ocb | * | * | *
+AEAD | aes-{128\|192\|256}-gcm | * | * | *
+AEAD | aes-{128\|192\|256}-ocb | * | * | 
 
 
 ## 1.2. 本地：
